@@ -1,0 +1,8 @@
+# RU.QX1.CANON local hygiene
+
+*~
+.*.swp
+.*.swo
+*.tmp
+*.bak
+.DS_Store
